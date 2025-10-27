@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: message
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+logging:
+  level:
+    com.learning: INFO
+    org.springframework.amqp: INFO
